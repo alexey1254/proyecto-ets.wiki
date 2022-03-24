@@ -1,3 +1,3 @@
-Partiendo del proyecto anteriormente descrito, obtenemos el siguiente diagrama de casos de uso.
+Partiendo del proyecto [anteriormente descrito](https://github.com/alexey1254/proyecto-ets/wiki), obtenemos el siguiente diagrama de casos de uso.
 
-Donde vemos tres actores el Jefe/Administrador que es quien podrá realizar la mayoría de las tareas y el Empleado que podrá acceder solo a algunas de ellas y el Cliente que también podrá acceder solo a alguna de las tareas. Para poder realizar cualquiera de ella aca uno de los actores deberá identificarse previamente. 
+Donde vemos tres actores el Jefe/Administrador que es quien podrá realizar la mayoría de las tareas y el Empleado que podrá acceder solo a algunas de ellas y el Cliente que también podrá acceder solo a alguna de las tareas. Para poder realizar cualquiera de ella cada uno de los actores deberá identificarse previamente. 
