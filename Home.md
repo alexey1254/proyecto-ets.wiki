@@ -1,3 +1,5 @@
+## Español
+
 <div align="justify">
 Bienvenido a la documentación del Proyecto ETS llamado GestiNess.<br><br>
 
@@ -10,4 +12,6 @@ Toda la información necesaria para entender sobre como funciona GestiNess la en
 
 - [Diagrama de Casos de Uso](https://github.com/alexey1254/proyecto-ets/wiki/Casos-de-uso)
 - [Diagrama de Clases](https://github.com/alexey1254/proyecto-ets/wiki/Diagrama-de-Clases)
+
+## English
 
