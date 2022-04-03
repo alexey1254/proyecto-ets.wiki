@@ -18,7 +18,7 @@ Toda la información necesaria para entender sobre como funciona GestiNess la en
 
 <h1>English</h1>
 
-<h2> Welcome to the ETS's Poject documentation called GestiNess.</h2>
+<h2> Welcome to the ETS's Project documentation called GestiNess.</h2>
 
 <p><b>GestiNess</b> is an application for basic business management where the boss of a company can manage easily clients, workers, providers, stock, Schedule, sales. With which can interact too the workers and clients of this company.</p>
 
