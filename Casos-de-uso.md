@@ -1,15 +1,16 @@
 # Especificacion de casos de uso
 
-Partiendo del proyecto [anteriormente descrito](https://github.com/alexey1254/proyecto-ets/wiki), obtenemos el siguiente diagrama de casos de uso
+<div align="justify">
+Partiendo del proyecto <a href="https://github.com/alexey1254/proyecto-ets/wiki">anteriormente descrito</a>, obtenemos el siguiente diagrama de casos de uso
+</div>
+
 <div align="center">
 <a href="https://github.com/alexey1254/proyecto-ets/blob/main/diagramas/CasoDeUsoProyecto-CasosDeUso2.0.drawio.png">
   <img src="https://github.com/alexey1254/proyecto-ets/blob/main/diagramas/CasoDeUsoProyecto-CasosDeUso2.0.drawio.png" height="450px"  />
 </a>
 </div>
 
-
 <div align="justify">
-
 Donde vemos tres actores el Jefe/Administrador que es quien podrá realizar la mayoría de las tareas y el Empleado que podrá acceder solo a algunas de ellas y el Cliente que también podrá acceder solo a alguna de las tareas. Para poder realizar cualquiera de ella cada uno de los actores deberá identificarse previamente. 
 
 <div>
