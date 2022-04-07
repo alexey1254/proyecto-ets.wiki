@@ -73,8 +73,7 @@ Para poder compilar y/o realizar cualquier modificación se requiere de lo sigui
 A continuación se detallará la forma de instalar el programa o programas necesarios para el despliegue de la aplicación 
 dependiendo de tu sistema operativo.
 
-<h3>Windows</h3>
-logo_windows
+<h3><img src="https://github.com/alexey1254/proyecto-ets/blob/main/imagenes/logos/logo_windows.png" width="40px"> Windows</h3>
 <h4>Instalación Java y Maven</h4>
 En primer lugar comprobamos si tenemos Java instalado y cual es su versión. Debemos abrir la CMD y escribir lo siguiente:
 ```
@@ -95,7 +94,7 @@ Si no lo tenemos o su versión es inferior a la requerida podemos descargarnos d
 mvn -version
 ``` 
 
-<h3>MAC</h3>
+<h3><img src="https://github.com/alexey1254/proyecto-ets/blob/main/imagenes/logos/logo_mac.png" width="60px"> MAC</h3>
 logo_mac
 
 <h4>Instalación Java y Maven</h4>
@@ -118,7 +117,7 @@ Si no lo tenemos o su versión es inferior a la requerida podemos descargarnos d
 mvn -version
 ``` 
 
-<h3>Linux</h3>
+<h3><img src="https://github.com/alexey1254/proyecto-ets/blob/main/imagenes/logos/logo_linux.png" width="70px"> Linux</h3>
 logo_linux
 
 <h4>Instalación Java y Maven</h4>
