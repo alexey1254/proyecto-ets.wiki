@@ -5,8 +5,8 @@ Partiendo del proyecto <a href="https://github.com/alexey1254/proyecto-ets/wiki"
 </div>
 
 <div align="center">
-<a href="https://github.com/alexey1254/proyecto-ets/blob/main/diagramas/CasoDeUsoProyecto-CasosDeUso2.0.drawio.png">
-  <img src="https://github.com/alexey1254/proyecto-ets/blob/main/diagramas/CasoDeUsoProyecto-CasosDeUso2.0.drawio.png" height="450px"  />
+<a href="https://github.com/alexey1254/proyecto-ets/blob/main/imagenes/diagramas/CasoDeUsoProyecto-CasosDeUso2.0.drawio.png">
+  <img src="https://github.com/alexey1254/proyecto-ets/blob/main/imagenes/diagramas/CasoDeUsoProyecto-CasosDeUso2.0.drawio.png" height="450px"  />
 </a>
 </div>
 
