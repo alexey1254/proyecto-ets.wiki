@@ -95,7 +95,6 @@ mvn -version
 ``` 
 
 <h3><img src="https://github.com/alexey1254/proyecto-ets/blob/main/imagenes/logos/logo_mac.png" width="60px"> MAC</h3>
-logo_mac
 
 <h4>Instalación Java y Maven</h4>
 En primer lugar comprobamos si tenemos Java instalado y cual es su versión. Para ello debemos abrir una terminal y escribir lo siguiente:
@@ -118,7 +117,6 @@ mvn -version
 ``` 
 
 <h3><img src="https://github.com/alexey1254/proyecto-ets/blob/main/imagenes/logos/logo_linux.png" width="70px"> Linux</h3>
-logo_linux
 
 <h4>Instalación Java y Maven</h4>
 En primer lugar comprobamos si tenemos Java instalado y cual es su versión. Para ello debemos abrir una terminal y escribir lo siguiente:
