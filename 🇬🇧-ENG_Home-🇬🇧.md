@@ -8,8 +8,8 @@
 All necessary information about the GestiNess's performance you will find it in corresponding sections:
 
 <ul>
-<a href="https://github.com/alexey1254/proyecto-ets/wiki/Use-Case-Diagram">Use Case Diagram</a><br>
-<a href="https://github.com/alexey1254/proyecto-ets/wiki/Class-Diagrama">Class Diagram</a>
+<a href="https://github.com/alexey1254/proyecto-ets/wiki/%F0%9F%87%AC%F0%9F%87%A7-ENG_Use-Case-Diagram-%F0%9F%87%AC%F0%9F%87%A7">Use Case Diagram</a><br>
+<a href="https://github.com/alexey1254/proyecto-ets/wiki/%F0%9F%87%AC%F0%9F%87%A7-ENG_Class-Diagram-%F0%9F%87%AC%F0%9F%87%A7">Class Diagram</a>
 </ul>
 
 </div>
