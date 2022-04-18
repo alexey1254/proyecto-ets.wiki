@@ -9,8 +9,8 @@ Toda la información necesaria para entender sobre como funciona GestiNess la en
 
 
 <ul>
-<a href="https://github.com/alexey1254/proyecto-ets/wiki/Casos-de-uso">Diagrama de Casos de Uso</a><br>
-<a href="https://github.com/alexey1254/proyecto-ets/wiki/Diagrama-de-Clases">Diagrama de Clases</a>
+<a href="https://github.com/alexey1254/proyecto-ets/wiki/%F0%9F%87%AA%F0%9F%87%B8-ES_Casos-de-uso-%F0%9F%87%AA%F0%9F%87%B8">Diagrama de Casos de Uso</a><br>
+<a href="https://github.com/alexey1254/proyecto-ets/wiki/%F0%9F%87%AA%F0%9F%87%B8-ES_Diagrama-de-Clases-%F0%9F%87%AA%F0%9F%87%B8">Diagrama de Clases</a>
 </ul>
 
 </div>
