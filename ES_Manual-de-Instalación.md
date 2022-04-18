@@ -6,68 +6,25 @@ Estos son los requisitos básicos para instalar la aplicación GestiNess. Si tu 
 Para poder compilar y/o realizar cualquier modificación se requiere de lo siguiente:
 
 <h2>Requisitos hardware</h2>
-<table>
-	<tr align="center">
-		<th>Nombre</th>
-		<th>Descripción</th>
-	</tr>
-	<tr>
-		<td>Procesador:</td>
-		<td>Intel Core i3, mínimo doble núcleo a 1 GHz</td>
-	</tr>
-	<tr>
-		<td>RAM:</td>
-		<td>2GB</td>
-	</tr>
-	<tr>
-		<td>Espacio en disco duro:</td>
-		<td>2GB</td>
-	</tr>
-	<tr>
-		<td>Conexión a Internet:</td>
-		<td>Imprescindible</td>
-	</tr>
-</table>
+
+| Nombre | Descripción |
+| --- | --- |
+| Procesador: | Intel Core i3, mínimo doble núcleo a 1 GHz |
+| RAM: | 2GB |
+| Espacio en disco duro: | 2GB |
+| Conexión a Internet: | Imprescindible |
+
 
 <h2>Requisitos Software</h2>
 
-<table>
-	<tr align="center">
-		<th>Nombre</th>
-		<th>Descripción</th>
-		<th>Versión</th>
-	</tr>
-	<tr>
-		<td>Sistema Operativo:</td>
-		<td>Windows, Mac, Linux, Android</td>
-		<td>Windows 8, MacOS X Yosemite, LinuxMint</td>
-	</tr>
-	<tr>
-		<td>Compilador de Java:</td>
-		<td>VSCODE, Eclipse, Netbeans, IntelliJ</td>
-		<td>VSCODE 1.55, Eclipse4.8,Netbeans 12,IntelliJ 2021.1.3</td>
-	</tr>
-	<tr>
-		<td>Java:</td>
-		<td>JDK</td>
-		<td>1.8</td>
-	</tr>
-	<tr>
-		<td>Java:</td>
-		<td>JRE</td>
-		<td>8</td>
-	</tr>
-	<tr>
-		<td>Navegadores Web:</td>
-		<td> --- </td>
-		<td>Internet Explorer 9.0, Firefox 3.6, Google Chrome 63.0.3239.132, Safari 10.1.2</td>
-	</tr>
-	<tr>
-		<td>Maven:</td>
-		<td> --- </td>
-		<td>3.6.3 </td>
-	</tr>
-</table>
+| Nombre | Descripción | Vesión |
+| --- | --- | --- |
+| Sistema Operativo: | Windows, Mac, Linux, Android | Windows 8, MacOS X Yosemite, LinuxMint |
+|Compilador de Java:  | VSCODE, Eclipse, Netbeans, IntelliJ | VSCODE 1.55, Eclipse4.8,Netbeans 12,IntelliJ 2021.1.3 |
+| Java: | JDK | 1.8 |
+| Java: | JRE | 8 |
+| Navegadores Web: | --- | Internet Explorer 9.0, Firefox 3.6, Google Chrome 63.0.3239.132, Safari 10.1.2 |
+| Maven: | --- | 3.6.3 |
 
 <h2>Instalación</h2>
 A continuación se detallará la forma de instalar el programa o programas necesarios para el despliegue de la aplicación 
