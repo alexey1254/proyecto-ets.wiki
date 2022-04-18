@@ -1,7 +1,7 @@
 # Especificacion de casos de uso
 
 <div align="justify">
-Partiendo del proyecto <a href="https://github.com/alexey1254/proyecto-ets/wiki">anteriormente descrito</a>, obtenemos el siguiente diagrama de casos de uso
+Partiendo del proyecto <a href="https://github.com/alexey1254/proyecto-ets/wiki/%F0%9F%87%AA%F0%9F%87%B8-ES_Home-%F0%9F%87%AA%F0%9F%87%B8">anteriormente descrito</a>, obtenemos el siguiente diagrama de casos de uso
 </div>
 
 <div align="center">
