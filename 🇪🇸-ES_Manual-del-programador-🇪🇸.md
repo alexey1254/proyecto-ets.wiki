@@ -41,14 +41,14 @@
 
 <ul>
 
-<li>Cliente: </li>
-<li>Compra: </li>
-<li>Empleado: </li>
-<li>Envio: </li>
-<li>Fecha: </li>
-<li>Persona: </li>
-<li>Producto: </li>
-<li>Proveedor: </li>
+<li>Cliente:<p>Con esta clase lo que se quiere conseguir es crear un cliente</p> </li>
+<li>Compra: <p>Se usa cuando un cliente compra</p></li>
+<li>Empleado: <p>Es usada para los empleados</p></li>
+<li>Envio: <p>Cuando un cliente quiere que se lle envíe un pedido a su casa</p></li>
+<li>Fecha: <p>Se usa en algunas clases del modulo para crear fechas</p></li>
+<li>Persona: <p>De aqui se crean las variables de algunas clases como la variable datos de la clase empleado o cliente para guardar sus datos.</p> </li>
+<li>Producto: <p>Es el producto que tenemos en la tienda</p> </li>
+<li>Proveedor: <p>Se usa para guardar información de los proveedores</p></li>
 
 </ul>
 <!-- Modulo de presentacion -->
