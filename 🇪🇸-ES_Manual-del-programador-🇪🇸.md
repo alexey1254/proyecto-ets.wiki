@@ -26,11 +26,15 @@
 <p>A continuación se muestran los módulos del programa</p>
 
 <h1>Modulos:</h1>
+<!-- Modulo de integracion -->
 
 <h2>Integración:</h2>
 
 <p>En el modulo de integración está todo lo relacionado con la integración del proyecto</p>
 
+<h3>Clases:</h3>
+
+<!-- Modulo de Logica -->
 <h2>Lógica:</h2>
 <p>En el módulo de lógica se encuentra la lógica del proyecto</p>
 <h3>Clases:</h3>
@@ -47,8 +51,10 @@
 <li>Proveedor: </li>
 
 </ul>
-
+<!-- Modulo de presentacion -->
 <h2>Presentación:</h2>
 <p>Aquí va todo lo relacionado con la presentación, es decir, la parte gráfica del proyecto</p>
-</div>
+
+<h3>Clases:</h3>
+
 </div>
