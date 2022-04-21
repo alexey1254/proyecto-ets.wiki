@@ -55,6 +55,21 @@ Donde vemos tres actores el Jefe/Administrador que es quien podrá realizar la m
 
 ## __Casos de uso__
 
+- ### Validarse
+
+    |  Caso de Uso CU | Validarse |
+    |---|---|
+    | Fuentes  | [Este caso de uso se sustenta aqui](https://github.com/alexey1254/proyecto-ets/wiki)  |
+    | Actor  | Cliente, Administrador, Empleado |
+    | Descripción | Se deberán identificar para poder obtener el rol correspondiente en la aplicación. |
+    | Flujo básico | Validarse |
+    | Pre-condiciones | Validarse |  
+    | Post-condiciones  |  |  
+    |  Requerimientos | Haber sido dado de alta por el Administrador |
+    |  Notas |  |
+    | Autores  | Grace Stephanie Caraballo Pose y Alejandro Marrero Cabrera |
+    |Fecha | 21/04/2022 |
+
 - ### Buscar Producto
 
     |  Caso de Uso CU | Buscar Producto |
