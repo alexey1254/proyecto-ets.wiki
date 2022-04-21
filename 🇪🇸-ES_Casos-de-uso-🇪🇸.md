@@ -1,4 +1,4 @@
-# Especificacion de casos de uso
+# Especificación de casos de uso
 
 <div align="justify">
 Partiendo del proyecto <a href="https://github.com/alexey1254/proyecto-ets/wiki/%F0%9F%87%AA%F0%9F%87%B8-ES_Home-%F0%9F%87%AA%F0%9F%87%B8">anteriormente descrito</a>, obtenemos el siguiente diagrama de casos de uso
@@ -21,7 +21,7 @@ Donde vemos tres actores el Jefe/Administrador que es quien podrá realizar la m
 
     |  Actor | Cliente |
     |---|---|
-    | Descripción  | Es la persona que realiza una busqueda o compra |
+    | Descripción  | Es la persona que realiza una búsqueda o compra |
     | Características  |  |
     | Relaciones |  |
     | Referencias | Realizar Compra, Buscar Producto |
@@ -36,7 +36,7 @@ Donde vemos tres actores el Jefe/Administrador que es quien podrá realizar la m
     | Descripción  | Jefe de la empresa  |
     | Características  |  |
     | Relaciones | Empleado |
-    | Referencias | Realizar Envio, Gestionar Stock, Gestionar Proveedor, Gestionar Horarios, Gestionar Cliente, Gestionar Empleado |
+    | Referencias | Realizar Envío, Gestionar Stock, Gestionar Proveedor, Gestionar Horarios, Gestionar Cliente, Gestionar Empleado |
     |  Notas |  |
     | Autores  | Grace Stephanie Caraballo Pose y Alejandro Marrero Cabrera |
     |Fecha | 23/03/2022 |
@@ -48,7 +48,7 @@ Donde vemos tres actores el Jefe/Administrador que es quien podrá realizar la m
     | Descripción  | Cualquier empleado que trabaje en la empresa  |
     | Características  |  |
     | Relaciones | Administrador |
-    | Referencias | Realizar Envio, Ver-Gestionar Stock, Ver-Gestionar Proveedor, Ver-Gestionar Horarios, Gestionar Cliente |
+    | Referencias | Realizar Envío, Ver-Gestionar Stock, Ver-Gestionar Proveedor, Ver-Gestionar Horarios, Gestionar Cliente |
     |  Notas |   |
     | Autores  | Grace Stephanie Caraballo Pose y Alejandro Marrero Cabrera |
     |Fecha | 23/03/2022 |
@@ -78,8 +78,8 @@ Donde vemos tres actores el Jefe/Administrador que es quien podrá realizar la m
     | Actor  | Cliente |
     | Descripción | El cliente realiza la compra |
     | Flujo básico | Validarse -> Buscar Producto -> Realizar Compra |
-    | Pre-condiciones | El cliente deberá tener alguno de los métodos de pago con los que se trabaja: Tarjeta de credito/debito, dinero en metálico, PayPal o Bizum |  
-    | Post-condiciones  | Solicitar Envío, Recoger,Devolver|  
+    | Pre-condiciones | El cliente deberá tener alguno de los métodos de pago con los que se trabaja: Tarjeta de crédito/debito, dinero en metálico, PayPal o Bizum |  
+    | Post-condiciones  | Solicitar Envío, Recoger, Devolver|  
     |  Requerimientos | Estar registrado y haber iniciado sesión (validarse) |
     |  Notas | |
     | Autores  | Grace Stephanie Caraballo Pose y Alejandro Marrero Cabrera |
@@ -91,9 +91,9 @@ Donde vemos tres actores el Jefe/Administrador que es quien podrá realizar la m
     |---|---|
     | Fuentes | [Este caso de uso se sustenta aqui](https://github.com/alexey1254/proyecto-ets/wiki)  |
     | Actor | Empleado, Administrador |
-    | Descripción | Cuando Cliente solicita el Envio, tanto Empleado como Administrador podrán Realizar Envio.  |
+    | Descripción | Cuando Cliente solicita el Envío, tanto Empleado como Administrador podrán Realizar Envío.  |
     | Flujo básico | Realizar Compra -> Solicitar Envío -> Realizar Envío |
-    | Pre-condiciones | El Clliente deberá Solicitar el Envio |  
+    | Pre-condiciones | El Cliente deberá Solicitar el Envío |  
     | Post-condiciones | |  
     | Requerimientos | Confirmación de compra |
     | Notas |  |
@@ -136,7 +136,7 @@ Donde vemos tres actores el Jefe/Administrador que es quien podrá realizar la m
     |---|---|
     | Fuentes | [Este caso de uso se sustenta aqui](https://github.com/alexey1254/proyecto-ets/wiki)  |
     | Actor | Administrador, Empleado |
-    | Descripción | Este caso de uso sirve para que Administrador pueda Ver, Crear y Editar los horarios de los empleados.Mientras que Empleado solo podrá Ver horario. |
+    | Descripción | Este caso de uso sirve para que Administrador pueda Ver, Crear y Editar los horarios de los empleados. Mientras que Empleado solo podrá Ver horario. |
     | Flujo básico | Validarse -> Gestionar Horarios |
     | Pre-condiciones | Validarse |  
     | Post-condiciones |  |  
@@ -171,6 +171,6 @@ Donde vemos tres actores el Jefe/Administrador que es quien podrá realizar la m
     | Pre-condiciones | Validarse |  
     | Post-condiciones |  |  
     | Requerimientos | Ser Administrador |
-    | Notas | Al editar, tambien se puede borrar el empleado |
+    | Notas | Al editar, también se puede borrar el empleado |
     | Autores  | Grace Stephanie Caraballo Pose y Alejandro Marrero Cabrera |
     | Fecha | 24/03/2022 |
