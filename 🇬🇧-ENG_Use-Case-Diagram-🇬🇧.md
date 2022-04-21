@@ -54,6 +54,21 @@ Where we see three actors, the Boss/Administrator, who is the one who will be ab
 
 ## __Use Cases__
 
+- ### Validate
+
+    |  Caso de Uso CU | Validate |
+    |---|---|
+    | Fuentes  | [This use case is supported here](https://github.com/alexey1254/proyecto-ets/wiki/%F0%9F%87%AC%F0%9F%87%A7-ENG_Home-%F0%9F%87%AC%F0%9F%87%A7) |
+    | Actor  | Customer, Administrator, Employee |
+    | Descripción | They must be identified in order to obtain the corresponding role in the application. |
+    | Flujo básico | Validate |
+    | Pre-condiciones |  |  
+    | Post-condiciones  |  |  
+    |  Requerimientos | Have been registered by the Administrator |
+    |  Notas |  |
+    | Autores  | Grace Stephanie Caraballo Pose and Alejandro Marrero Cabrera |
+    |Fecha | 21/04/2022 |
+
 - ### Search Product
 
     |  Use Case | Search Product |
