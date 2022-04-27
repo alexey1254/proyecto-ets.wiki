@@ -17,7 +17,7 @@ Para poder compilar y/o realizar cualquier modificación se requiere de lo sigui
 
 <h2>Requisitos Software</h2>
 
-| Nombre | Descripción | Vesión |
+| Nombre | Descripción | Versión |
 | --- | --- | --- |
 | Sistema Operativo: | Windows, Mac, Linux, Android | Windows 8, MacOS X Yosemite, LinuxMint |
 |Compilador de Java:  | VSCODE, Eclipse, Netbeans, IntelliJ | VSCODE 1.55, Eclipse4.8,Netbeans 12,IntelliJ 2021.1.3 |
