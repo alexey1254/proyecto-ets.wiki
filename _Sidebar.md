@@ -25,5 +25,3 @@
   - ### [__Installation guide__](https://github.com/alexey1254/proyecto-ets/wiki/%F0%9F%87%AC%F0%9F%87%A7-ENG_Installation-Guide)
 
   - ### [__Programmer manual__](https://github.com/alexey1254/proyecto-ets/wiki/%F0%9F%87%AC%F0%9F%87%A7-ENG_Programmer-Manual)
-
-
