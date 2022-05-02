@@ -1,6 +1,6 @@
 # Español
 
-- ## [Home](https://github.com/alexey1254/proyecto-ets/wiki)
+- ## [Home](https://github.com/alexey1254/proyecto-ets/wiki/%F0%9F%87%AA%F0%9F%87%B8-ES_Home)
 
   - ### [__Diagrama entidad relacion__](https://github.com/alexey1254/proyecto-ets/wiki/%F0%9F%87%AA%F0%9F%87%B8--ES_Diagrama-Entidad-Relaci%C3%B3n)
 
