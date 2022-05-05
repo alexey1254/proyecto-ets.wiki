@@ -114,7 +114,7 @@ mvn-version
 
 #### Installing the IDE from repositories
 
-If you prefer to install the IDEs from repositories you can follow the steps described in the following <a href="https://github.com/GraceCaraballoP/ENG_IDE">link</a> and select the IDE you prefer or do it in the way described in the next point.
+If you prefer to install the IDEs from repositories you can follow the steps described in the following <a href="https://github.com/GraceCaraballoP/IDE">link</a> and select the IDE you prefer or do it in the way described in the next point.
 
 
 
