@@ -11,11 +11,11 @@ Nuestra base de datos se sustenta en el siguiente modelo __Entidad/Relación__:
 
 Del cual se obtienen un total de 15 tablas de las cuales describimos a continuación sus atributos, claves <u>primarias</u> y __foráneas__:
 
-__Empleado__ (<u>codigoEmpleado</u>, dni, nombre, apellido, fechaNacimiento, cargo, __codigoValidarse__)
+__Empleado__ (<u>codigoEmpleado</u>, dni, nombre, apellido1, apellido2, fechaNacimiento, cargo, __codigoValidarse__)
 
 __Administrador__ (<u>codigoAdministrador</u>, dni, __codigoValidarse__)
 
-__Cliente__ (<u>codigoCliente</u>, dni, nombre, apellido, direccion, __codigoValidarse__)
+__Cliente__ (<u>codigoCliente</u>, dni, nombre, apellido1, apellido2, direccion, __codigoValidarse__)
 
 __Validarse__ (<u>codigoValidarse</u>, contrasenia)
 
@@ -29,9 +29,9 @@ __AdministradorProveedor__ (__<u>codigoAdministrador</u>__, __<u>codigoProveedor
 
 __ProveedorProducto__ (__<u>codigoProveedor</u>__, __<u>codigoProducto</u>__)
 
-__Producto__ (<u>codigoProveedor</u>, nombre, peso, precio, __codigoStock__)
+__Producto__ (<u>codigoProducto</u>, nombre, peso, precio, __codigoStock__)
 
-__Envio__ (<u>codigoEnvio</u>, FechaSolicitud, fechaEnvio, fechaEstimada, estado, __codigoAdministrador__)
+__Envio__ (<u>codigoEnvio</u>, fechaSolicitud, fechaEnvio, fechaEstimada, estado, __codigoAdministrador__)
 
 __Compra__ (<u>codigoCompra</u>, numFactura, fecha, codigoEnvio, __codigoCliente__)
 
