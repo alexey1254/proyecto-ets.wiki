@@ -29,13 +29,11 @@ __AdministradorProveedor__ (__<u>codigoAdministrador</u>__, __<u>codigoProveedor
 
 __ProveedorProducto__ (__<u>codigoProveedor</u>__, __<u>codigoProducto</u>__)
 
-__Producto__ (<u>codigoProducto</u>, nombre, peso, precio, __codigoStock__)
+__Producto__ (<u>codigoProducto</u>, nombre, peso, precio, stock)
 
 __Envio__ (<u>codigoEnvio</u>, fechaSolicitud, fechaEnvio, fechaEstimada, estado, __codigoAdministrador__)
 
 __Compra__ (<u>codigoCompra</u>, numFactura, fecha, codigoEnvio, __codigoCliente__)
-
-__Stock__ (<u>codigoStock</u>, cantidad)
 
 __ProductoCompra__ (__<u>codigoProducto</u>__, __<u>codigoCompra</u>__, cantidad)
 
