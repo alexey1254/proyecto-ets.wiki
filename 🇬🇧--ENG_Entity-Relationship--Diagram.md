@@ -29,13 +29,11 @@ __AdministratorSupplier__ (__<u>administratorCode</u>__, __<u>supplierCode</u>__
 
 __SupplierProduct__ (__<u>supplierCode</u>__, __<u>productCode</u>__)
 
-Product (<u>productCode</u>, name, weight, price, __stockCode__)
+Product (<u>productCode</u>, name, weight, price, stock)
 
 Shipping (<u>shippingCode</u>, requestDate, shippingDate, estimatedDate, status, __administratorCode__)
 
 Purchase (<u>purchaseCode</u>, orderNum, date, shippingCode, __customerCode__)
-
-Stock (<u>stockCode</u>, quantity)
 
 ProductPurchase (__<u>productCode</u>__, __<u>purchaseCode</u>__, quantity)
 
