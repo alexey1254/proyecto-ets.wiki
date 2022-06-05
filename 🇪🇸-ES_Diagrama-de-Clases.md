@@ -4,3 +4,5 @@ El diagrama de clases correspondiente a <b><a href="https://github.com/alexey125
 <div align="center">
   <img src="https://github.com/alexey1254/proyecto-ets/blob/main/imagenes/diagramas/DiagramaClasesProyecto.drawio.png" width="800px">
 </div>
+
+### [Volver](https://github.com/alexey1254/proyecto-ets/wiki/%F0%9F%87%AA%F0%9F%87%B8-ES_Home)

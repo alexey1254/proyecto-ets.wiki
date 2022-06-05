@@ -189,3 +189,5 @@ Donde vemos tres actores el Jefe/Administrador que es quien podrá realizar la m
     | Notas | Al editar, también se puede borrar el empleado |
     | Autores  | Grace Stephanie Caraballo Pose y Alejandro Marrero Cabrera |
     | Fecha | 24/03/2022 |
+
+### [Volver](https://github.com/alexey1254/proyecto-ets/wiki/%F0%9F%87%AA%F0%9F%87%B8-ES_Home)
