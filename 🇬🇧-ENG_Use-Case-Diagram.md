@@ -188,3 +188,6 @@ Where we see three actors, the Boss/Administrator, who is the one who will be ab
     | Notes | When editing an employer it can be deleted |
     | Authors | Grace Stephanie Caraballo Pose and Alejandro Marrero Cabrera |
     | Date | 16/04/2022 |
+
+
+### [Go back](https://github.com/alexey1254/proyecto-ets/wiki/%F0%9F%87%AC%F0%9F%87%A7-ENG_Home)
