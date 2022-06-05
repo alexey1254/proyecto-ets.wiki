@@ -1,4 +1,4 @@
-# Requisitos de la instalación de GestiNess
+# GestiNess installation requirements
 
 <div align="justify">
 
